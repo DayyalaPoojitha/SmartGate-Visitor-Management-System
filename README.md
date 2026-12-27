@@ -26,6 +26,50 @@ An embedded-based smart visitor management system for authorized entry/exit moni
 | Output Interface | LCD and PC Serial Terminal |
 
 ---
+## System Architecture
+
+The ARM7 LPC2148 microcontroller acts as the central controller of the SmartGate system. It manages visitor authentication, entry and exit operations, RTC-based timestamp recording, administrator authentication and communication with external interfaces.
+
+The system uses Flash memory to store authorized Visitor IDs, while RAM maintains visitor entry/exit status, occupancy and visit duration.
+
+```mermaid
+flowchart TD
+    A[4x4 Keypad] --> G[ARM7 LPC2148]
+    B[SW1 - Entry P0.18] --> G
+    C[SW2 - Exit P0.19] --> G
+    D[SW3 - Admin EINT1] --> G
+    E[RTC Module] <--> G
+
+    subgraph LPC2148["ARM7 LPC2148 Controller"]
+        G
+        F[Flash Program Memory<br/>Authorized Visitor IDs]
+        H[RAM<br/>Visitor Records]
+        I[GPIO / VIC / Interrupt]
+        J[ID Validation and Authentication]
+    end
+
+    G --> K[16x2 LCD Display]
+    G --> L[UART0 / MAX232]
+    L --> M[PC Serial Terminal]
+
+    G <--> F
+    G <--> H
+```
+
+**System Working:**
+
+- The 4x4 keypad accepts visitor IDs and administrator credentials.
+- SW1 registers visitor entry.
+- SW2 registers visitor exit.
+- SW3 triggers the EINT1 administrator interrupt.
+- The RTC provides date and time information.
+- Flash memory stores predefined authorized Visitor IDs.
+- RAM maintains visitor status, occupancy and duration.
+- The LCD displays system information and messages.
+- UART0 sends timestamped event logs to the PC terminal.
+
+---
+
 
 ## About the Project
 
