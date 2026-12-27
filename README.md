@@ -246,9 +246,9 @@ Embedded Systems Project
 
 **Development Tools:** Keil µVision and Proteus
 
-**GitHub Profile:** 
+**GitHub Profile:** [@DayyalaPoojitha](https://github.com/DayyalaPoojitha)
 
-**Project Repository:** 
+**Project Repository:** [SmartGate-Visitor-Management-System](https://github.com/DayyalaPoojitha/SmartGate-Visitor-Management-System)
 
 ---
 
