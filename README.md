@@ -232,6 +232,30 @@ The SmartGate project provides practical experience with:
 - Visitor entry/exit tracking and occupancy management.
 - Embedded system debugging and hardware testing.
 
+## Author
 
+**Dayyala Poojitha**
+
+Embedded Systems Project
+
+**Project:** SmartGate – Authorized Visitor Management System with Password-Protected RTC Configuration
+
+**Microcontroller:** ARM7 LPC2148
+
+**Programming Language:** Embedded C
+
+**Development Tools:** Keil µVision and Proteus
+
+**GitHub Profile:** 
+
+**Project Repository:** 
+
+---
+
+<p align="center">
+  **SmartGate**<br>
+  Authorized Visitor Management System with Password-Protected RTC Configuration<br>
+  <i>ARM7 LPC2148 | Embedded C | Embedded Systems</i>
+</p>
 
 
