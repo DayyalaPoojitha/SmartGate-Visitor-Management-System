@@ -193,6 +193,18 @@ The system ensures secure visitor management by validating IDs and preventing du
   <b> RTC Denied–Visitors Currently Inside </b>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+ <img src="https://github.com/user-attachments/assets/08516e14-35cd-48b3-a275-253b7153e70f" width="400" />
+  <br/>
+  <b> Invalid password entered</b>
+    </td>
+     <td align="center">
+  <img src="https://github.com/user-attachments/assets/756ffbb0-4258-467d-8f99-ce180659d963" width="400"/>
+  <br/>
+  <b> Tries-left </b>
+    </td>
+  </tr>
 </table>
 
 ### 3.Visitor Entry and Exit Management
