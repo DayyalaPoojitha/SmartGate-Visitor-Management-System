@@ -166,12 +166,29 @@ The system ensures secure visitor management by validating IDs and preventing du
   </tr>
 </table>
 
-### 2.Admin logs
+### 2. Admin Logs
 
-<img width="1296" height="728" alt="admin-password-entered" src="https://github.com/user-attachments/assets/74d77aab-54bd-44e9-a447-f6aed0dcd2b7" />
-<img width="1296" height="728" alt="admin-authentication-success" src="https://github.com/user-attachments/assets/0f7a3d99-9a52-41b7-a25f-526e6189b969" />
-<img width="1010" height="521" alt="admin_password_denied" src="https://github.com/user-attachments/assets/e9a84e6d-043e-40e6-ac6f-f5543449f7e2" />
-
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/74d77aab-54bd-44e9-a447-f6aed0dcd2b7" width="400"/>
+      <br/>
+      <b>Admin Password Entry</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/0f7a3d99-9a52-41b7-a25f-526e6189b969" width="400"/>
+      <br/>
+      <b>Admin Authentication Success</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/e9a84e6d-043e-40e6-ac6f-f5543449f7e2" width="400"/>
+      <br/>
+      <b>Admin Authentication Failed</b>
+    </td>
+  </tr>
+</table>
 ### 3.Visitors
 
 <img width="2255" height="1091" alt="visitors_enter_id" src="https://github.com/user-attachments/assets/906921c1-15cb-4000-a9cc-e5ec6d16aeb7" />
