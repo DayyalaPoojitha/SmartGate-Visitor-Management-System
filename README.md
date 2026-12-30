@@ -149,27 +149,25 @@ The SmartGate system operates in three modes:
 
 The system ensures secure visitor management by validating IDs and preventing duplicate entries and invalid exit operations.
 ## Project Implementation Gallery
-1.Hardware setup
+# 1.Hardware setup
+
 <img width="1296" height="728" alt="title_smartgateready" src="https://github.com/user-attachments/assets/12ad625c-73e5-4672-8c39-0ef891ff16be" />
 <img width="1296" height="728" alt="smartgate_overview" src="https://github.com/user-attachments/assets/d689c311-8238-4062-8a74-709eaa238b0b" />
-2.admin logs
+# 2.admin logs
+
 <img width="1296" height="728" alt="admin-password-entered" src="https://github.com/user-attachments/assets/74d77aab-54bd-44e9-a447-f6aed0dcd2b7" />
 <img width="1296" height="728" alt="admin-authentication-success" src="https://github.com/user-attachments/assets/0f7a3d99-9a52-41b7-a25f-526e6189b969" />
-<img width="728" height="1296" alt="admin_password_denied" src="https://github.com/user-attachments/assets/a5f56947-23e1-4e3a-a061-273bac2722e4" />
-<img width="949" height="529" alt="visitor-occupancy-display" src="https://github.com/user-attachments/assets/104c53ce-6836-44f5-8e6a-b1648ecee24d" />
-<img width="1296" height="728" alt="RTC_edit_denied_visitor_count" src="https://github.com/user-attachments/assets/c1b75922-2777-4fa5-839c-ffda4461b094" />
+<img width="1010" height="521" alt="admin_password_denied" src="https://github.com/user-attachments/assets/e9a84e6d-043e-40e6-ac6f-f5543449f7e2" />
+# 3.visitors
 
-3.visitors
 <img width="2255" height="1091" alt="visitors_enter_id" src="https://github.com/user-attachments/assets/906921c1-15cb-4000-a9cc-e5ec6d16aeb7" />
 <img width="1296" height="728" alt="entry-success" src="https://github.com/user-attachments/assets/56d30f0e-2ee2-402e-9396-6088d004dc4c" />
 <img width="1296" height="728" alt="exit-id-entered" src="https://github.com/user-attachments/assets/7643cad1-f060-4fec-a1ec-fb87fc3183d9" />
 <img width="1296" height="728" alt="exit-success" src="https://github.com/user-attachments/assets/6029c398-4b5f-47e8-b408-6c7ac96a8c3d" />
 <img width="2160" height="1076" alt="invalid-entered-id" src="https://github.com/user-attachments/assets/155254c8-ebe5-4241-850e-b29cbe51019d" />
+<img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" />
 <img width="1296" height="728" alt="invalid-visitor-id" src="https://github.com/user-attachments/assets/a5cf15fc-2310-4169-bcd6-9bdb21a76301" />
-
-
-
-
+<img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/1952e7d2-7248-4ba8-9d84-ee65698dc904" />
 
 
 ## Development Environment
