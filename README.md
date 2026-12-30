@@ -166,7 +166,7 @@ The system ensures secure visitor management by validating IDs and preventing du
   </tr>
 </table>
 
-### 2. Admin Logs
+### 2. Admin Authentication
 
 <table>
   <tr>
@@ -189,16 +189,54 @@ The system ensures secure visitor management by validating IDs and preventing du
     </td>
   </tr>
 </table>
-### 3.Visitors
 
-<img width="2255" height="1091" alt="visitors_enter_id" src="https://github.com/user-attachments/assets/906921c1-15cb-4000-a9cc-e5ec6d16aeb7" />
-<img width="1296" height="728" alt="entry-success" src="https://github.com/user-attachments/assets/56d30f0e-2ee2-402e-9396-6088d004dc4c" />
-<img width="1296" height="728" alt="exit-id-entered" src="https://github.com/user-attachments/assets/7643cad1-f060-4fec-a1ec-fb87fc3183d9" />
-<img width="1296" height="728" alt="exit-success" src="https://github.com/user-attachments/assets/6029c398-4b5f-47e8-b408-6c7ac96a8c3d" />
-<img width="2160" height="1076" alt="invalid-entered-id" src="https://github.com/user-attachments/assets/155254c8-ebe5-4241-850e-b29cbe51019d" />
-<img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" />
-<img width="1296" height="728" alt="invalid-visitor-id" src="https://github.com/user-attachments/assets/a5cf15fc-2310-4169-bcd6-9bdb21a76301" />
-<img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" />
+### 3.Visitor Entry and Exit Management
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/906921c1-15cb-4000-a9cc-e5ec6d16aeb7" width="400"/>
+      <br/>
+      <b>Visitor ID Entry</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/56d30f0e-2ee2-402e-9396-6088d004dc4c" width="400"/>
+      <br/>
+      <b>Visitor Entry Success</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/7643cad1-f060-4fec-a1ec-fb87fc3183d9" width="400"/>
+      <br/>
+      <b>Visitor Exit ID Entry</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6029c398-4b5f-47e8-b408-6c7ac96a8c3d" width="400"/>
+      <br/>
+      <b>Visitor Exit Success</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/155254c8-ebe5-4241-850e-b29cbe51019d" width="400"/>
+      <br/>
+      <b>Invalid Visitor ID Entered</b>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" width="400"/>
+      <br/>
+      <b>Invalid Visitor Message</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/a5cf15fc-2310-4169-bcd6-9bdb21a76301" width="400"/>
+      <br/>
+      <b>Visitor ID Validation Failed</b>
+    </td>
+  </tr>
+</table>
 
 
 ## Development Environment
