@@ -170,8 +170,9 @@ The system ensures secure visitor management by validating IDs and preventing du
 <img width="2160" height="1076" alt="invalid-entered-id" src="https://github.com/user-attachments/assets/155254c8-ebe5-4241-850e-b29cbe51019d" />
 <img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" />
 <img width="1296" height="728" alt="invalid-visitor-id" src="https://github.com/user-attachments/assets/a5cf15fc-2310-4169-bcd6-9bdb21a76301" />
-<img width="17
-sub heading under project implementation are getting like text .how to make bold or like headings
+<img width="1792" height="1058" alt="invalid-visitor" src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" />
+
+
 ## Development Environment
 
 | Tool | Usage |
