@@ -149,11 +149,18 @@ The SmartGate system operates in three modes:
 
 The system ensures secure visitor management by validating IDs and preventing duplicate entries and invalid exit operations.
 ## Project Implementation Gallery
+### 1. Hardware Setup
 
-### 1.Hardware setup
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/12ad625c-73e5-4672-8c39-0ef891ff16be" width="48%" />
+  <img src="https://github.com/user-attachments/assets/d689c311-8238-4062-8a74-709eaa238b0b" width="48%" />
+</p>
 
-<img width="1296" height="728" alt="title_smartgateready" src="https://github.com/user-attachments/assets/12ad625c-73e5-4672-8c39-0ef891ff16be" />
-<img width="1296" height="728" alt="smartgate_overview" src="https://github.com/user-attachments/assets/d689c311-8238-4062-8a74-709eaa238b0b" />
+<p align="center">
+  <b>SmartGate System Ready</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>SmartGate Hardware Overview</b>
+</p>
 
 ### 2.Admin logs
 
