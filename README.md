@@ -183,9 +183,14 @@ The system ensures secure visitor management by validating IDs and preventing du
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/e9a84e6d-043e-40e6-ac6f-f5543449f7e2" width="400"/>
-      <br/>
-      <b>Admin Authentication Failed</b>
+  <img  src="https://github.com/user-attachments/assets/4e1dc6ec-9123-46df-bd75-485639939029" width="400" />
+  <br/>
+  <b> RTC SetTime</b>
+    </td>
+     <td align="center">
+  <img  src="https://github.com/user-attachments/assets/4fbdfbf8-43be-4e7f-926f-18c16589a5bd" width="400" />
+  <br/>
+  <b> RTC Denied–Visitors Currently Inside </b>
     </td>
   </tr>
 </table>
