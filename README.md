@@ -235,9 +235,13 @@ The system ensures secure visitor management by validating IDs and preventing du
       <br/>
       <b>Visitor ID Validation Failed</b>
     </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3190c21a-fe77-4994-910d-1cbec08ae120" width="400"/>
+      <br/>
+      <b>Invalid Exit Message</b>
+    </td>
   </tr>
 </table>
-
 
 ## Development Environment
 
