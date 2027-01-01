@@ -441,7 +441,8 @@ void AdminMenu(void)// Function to handle the complete administrator session.It 
       ShowMsg("ADMIN LOCKED","TRY AFTER 30 S");// Display the account locked message on the LCD.
       LogTime();// Log the current RTC time.
       UART0_TxStr("ADMIN LOCKED - REQUEST REJECTED\r\n");// Record the rejected administrator request through UART.
-      delay_ms(3000); // Keep the lock message visible for 3 seconds.              return;// Exit the admin function without allowing login.
+      delay_ms(3000); // Keep the lock message visible for 3 seconds.              
+		return;// Exit the admin function without allowing login.
     }
     locked=0;// Lockout period has expired.Unlock the administrator account.
     fail_count=0;// Reset the failed login attempt counter.
@@ -486,15 +487,19 @@ void AdminMenu(void)// Function to handle the complete administrator session.It 
       ShowMsg("ADMIN LOCKED","WAIT 30 SECONDS");// Display the administrator locked message.
       LogTime(); // Log the current RTC time.
       UART0_TxStr("ADMIN LOCKED FOR 30 S\r\n");// Record the 30-second administrator lock through UART.
-          delay_ms(3000);                                                                       // Keep the locked message visible for 3 seconds.                                                                                                                                                                             return;  // Exit the admin function.
-                                                                                  }                                                                                 SessionClosed(); // Log that the current administrator session is closed.
-    ShowMsg("WRONG PASSWORD"," TRIES LEFT:");// Display the incorrect password message.                                                                           CharLCD('0'+(MAX_ATTEMPTS-fail_count));// Display the remaining number of login attempts.MAX_ATTEMPTS - fail_count gives the remaining attempts.Adding '0' converts the single digit into an ASCII character.
-        delay_ms(3000);// Keep the error message visible for 3 seconds.              }
+          delay_ms(3000);// Keep the locked message visible for 3 seconds.                                                                                                                                                                             return;  // Exit the admin function.
+                                                                                  
+	 }                                                                                 
+	  SessionClosed(); // Log that the current administrator session is closed.
+    ShowMsg("WRONG PASSWORD"," TRIES LEFT:");// Display the incorrect password message.                                                                           
+	  CharLCD('0'+(MAX_ATTEMPTS-fail_count));// Display the remaining number of login attempts.MAX_ATTEMPTS - fail_count gives the remaining attempts.Adding '0' converts the single digit into an ASCII character.
+        delay_ms(3000);// Keep the error message visible for 3 seconds.             
+  }
 
          fail_count=0; // Reset the failed attempt counter after successful authentication.
   LogTime();// Log the current RTC time.
   UART0_TxStr("AUTHENTICATION SUCCESS\r\n"); // Record successful administrator authentication through UART.
-                                                                             // Enter the administrator menu after successful authentication.
+      // Enter the administrator menu after successful authentication.
     // The menu remains active until the administrator exits,
     // an input operation times out, or an RTC editing function returns a timeout.
   while(1)
@@ -535,7 +540,7 @@ void AdminMenu(void)// Function to handle the complete administrator session.It 
           }
   SessionClosed();  // Log the administrator session closure through UART.
 }
-}
+
 
 
 
