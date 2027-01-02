@@ -1,7 +1,11 @@
 # SmartGate-Visitor-Management-System
-<img src="https://github.com/user-attachments/assets/4d8f37be-931c-40b0-bdf9-79956c95e7f3" width="760"/>
 <p align="center">
-ARM7 LPC2148   |   Embedded C   |   Visitor Management   |   RTC-Based Tracking
+  <img src="https://github.com/user-attachments/assets/4d8f37be-931c-40b0-bdf9-79956c95e7f3" width="760"/>
+</p>
+
+<p align="center">
+  ARM7 LPC2148 &nbsp; | &nbsp; Embedded C &nbsp; | &nbsp; Visitor Management &nbsp; | &nbsp; RTC-Based Tracking
+</p>
   
 An embedded-based smart visitor management system for authorized entry/exit monitoring, secure authentication, and real-time occupancy tracking.
 
