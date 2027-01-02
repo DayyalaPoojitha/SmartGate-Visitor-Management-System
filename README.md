@@ -209,7 +209,7 @@ The system ensures secure visitor management by validating IDs and preventing du
     <td align="center">
  <img src="https://github.com/user-attachments/assets/756ffbb0-4258-467d-8f99-ce180659d963" width="400" />
   <br/>
-  <b> 1Try-left(2)</b>
+  <b> 1Try-left</b>
     </td>
      <td align="center">
   <img src="https://github.com/user-attachments/assets/18d1c199-6cf2-4e26-9052-8074bf2d7f4e" width="400"/>
