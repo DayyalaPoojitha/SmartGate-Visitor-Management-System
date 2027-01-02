@@ -118,7 +118,7 @@ flowchart TD
 ---
 ### UART Log
 
-Log captured from the PC terminal ([full file](TerminalLog.txt)):
+Log captured from the PC terminal ([full file](Keilproject/TerminalLog.txt)):
 
 ```text
 SMARTGATE READY | 12/12/2026 10:09:12
