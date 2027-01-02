@@ -1,5 +1,5 @@
 # SmartGate-Visitor-Management-System
-<img width="1600" height="1200" alt="project_overview" src="https://github.com/user-attachments/assets/4d8f37be-931c-40b0-bdf9-79956c95e7f3" />
+<img src="https://github.com/user-attachments/assets/4d8f37be-931c-40b0-bdf9-79956c95e7f3" width="760"/>
 <p align="center">
 ARM7 LPC2148   |   Embedded C   |   Visitor Management   |   RTC-Based Tracking
   
