@@ -163,7 +163,7 @@ ADMIN SESSION CLOSED
 The SmartGate Visitor Management System is simulated using Proteus ISIS to verify the circuit connections and observe the system functionality before hardware implementation.
 
 <p align="center">
-  <img src="<img width="1093" height="817" alt="proteus" src="https://github.com/user-attachments/assets/52c0b7d5-f526-49bb-89c9-af17c9800b44" />
+   <img src="https://github.com/user-attachments/assets/08cdf011-a5f6-4c47-ae06-9e94bec8f030" width="760" />
 </p>
 
 ### Simulation Procedure
