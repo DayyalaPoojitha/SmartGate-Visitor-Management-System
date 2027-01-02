@@ -378,6 +378,8 @@ LogTime();// Log the current RTC time.
 UART0_TxStr("INVALID DAY-RTC NOT CHANGED\r\n"); // Transmit the invalid weekday event through UART.
 delay_ms(3000);// Keep the error message visible for 3 seconds.
 }
+if(!OccupancyZero())// Allow date editing only when no visitors are inside.
+    return READ_OK;	
 LogOld();// Log the previous RTC date and time.
 SetRTCDay(b[0]);// Update the RTC weekday with the entered value.
 LogNew();// Log the updated RTC information.
@@ -487,7 +489,8 @@ void AdminMenu(void)// Function to handle the complete administrator session.It 
       ShowMsg("ADMIN LOCKED","WAIT 30 SECONDS");// Display the administrator locked message.
       LogTime(); // Log the current RTC time.
       UART0_TxStr("ADMIN LOCKED FOR 30 S\r\n");// Record the 30-second administrator lock through UART.
-          delay_ms(3000);// Keep the locked message visible for 3 seconds.                                                                                                                                                                             return;  // Exit the admin function.
+          delay_ms(3000);// Keep the locked message visible for 3 seconds.    
+		 return;  // Exit the admin function.
                                                                                   
 	 }                                                                                 
 	  SessionClosed(); // Log that the current administrator session is closed.
