@@ -158,7 +158,7 @@ ADMIN SESSION CLOSED
 ```
 
 ---
-## 🧪 Proteus Circuit Simulation
+## Proteus Circuit Simulation
 
 The SmartGate Visitor Management System is simulated using Proteus ISIS to verify the circuit connections and observe the system functionality before hardware implementation.
 
