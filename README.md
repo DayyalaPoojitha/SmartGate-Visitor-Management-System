@@ -200,12 +200,25 @@ The system ensures secure visitor management by validating IDs and preventing du
   <b> Invalid password entered</b>
     </td>
      <td align="center">
-  <img src="https://github.com/user-attachments/assets/756ffbb0-4258-467d-8f99-ce180659d963" width="400"/>
+  <img src="https://github.com/user-attachments/assets/77367959-fe5f-4676-ac8b-94f027ad7bf1" width="400"/>
   <br/>
-  <b> Tries-left </b>
+  <b> 2Tries-left </b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+ <img src="https://github.com/user-attachments/assets/756ffbb0-4258-467d-8f99-ce180659d963" width="400" />
+  <br/>
+  <b> 1Try-left(2)</b>
+    </td>
+     <td align="center">
+  <img src="https://github.com/user-attachments/assets/18d1c199-6cf2-4e26-9052-8074bf2d7f4e" width="400"/>
+  <br/>
+  <b> Locked-30sec </b>
     </td>
   </tr>
 </table>
+
 
 ### 3.Visitor Entry and Exit Management
 
