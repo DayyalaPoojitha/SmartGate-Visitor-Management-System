@@ -61,29 +61,41 @@ The ARM7 LPC2148 microcontroller acts as the central controller of the SmartGate
 
 The system uses Flash memory to store authorized Visitor IDs, while RAM maintains visitor entry/exit status, occupancy and visit duration.
 
-```mermaid
 flowchart TD
-    A[4x4 Keypad] --> G[ARM7 LPC2148]
-    B[SW1 - Entry P0.18] --> G
-    C[SW2 - Exit P0.19] --> G
-    D[SW3 - Admin EINT1] --> G
-    E[RTC Module] <--> G
-
-    subgraph LPC2148["ARM7 LPC2148 Controller"]
-        G
-        F[Flash Program Memory<br/>Authorized Visitor IDs]
-        H[RAM<br/>Visitor Records]
-        I[GPIO / VIC / Interrupt]
-        J[ID Validation and Authentication]
+    subgraph INPUTS["Inputs and Clock"]
+        A["4x4 Keypad"]
+        B["SW1 - Entry<br/>P0.18"]
+        C["SW2 - Exit<br/>P0.19"]
+        D["SW3 - Admin<br/>EINT1"]
+        E["RTC Module"]
     end
 
-    G --> K[16x2 LCD Display]
-    G --> L[UART0 / MAX232]
-    L --> M[PC Serial Terminal]
+    subgraph LPC2148["ARM7 LPC2148 Controller"]
+        G["ARM7 LPC2148"]
+        F["Flash Program Memory<br/>Authorized Visitor IDs"]
+        H["RAM<br/>Visitor Records"]
+        I["GPIO / VIC / Interrupt"]
+        J["ID Validation and<br/>Authentication"]
 
-    G <--> F
-    G <--> H
-```
+        G <--> F
+        G <--> H
+    end
+
+    subgraph OUTPUTS["Display and Serial Communication"]
+        K["16x2 LCD Display"]
+        L["UART0 / MAX232"]
+        M["PC Serial Terminal"]
+
+        L --> M
+    end
+
+    A --> G
+    B --> G
+    C --> G
+    D --> G
+    E <--> G
+    G --> K
+    G --> L
 
 **System Working:**
 
