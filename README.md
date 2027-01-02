@@ -158,6 +158,35 @@ ADMIN SESSION CLOSED
 ```
 
 ---
+## 🧪 Proteus Circuit Simulation
+
+The SmartGate Visitor Management System is simulated using Proteus ISIS to verify the circuit connections and observe the system functionality before hardware implementation.
+
+<p align="center">
+  <img src="<img width="1093" height="817" alt="proteus" src="https://github.com/user-attachments/assets/52c0b7d5-f526-49bb-89c9-af17c9800b44" />
+</p>
+
+### Simulation Procedure
+
+1. Open `smartgate.DSN` from the [Proteus](Proteus) directory.
+2. Double-click the LPC2148 microcontroller.
+3. Browse and select the compiled `smartgate.hex` file.
+4. Click the **Play** button to start the simulation.
+5. Observe the LCD output and system responses.
+
+### Keypad Mapping in Proteus
+
+The Proteus keypad uses the following key mapping:
+
+| Required Key | Proteus Key |
+|---|---|
+| 1, 2, 3 | 7, 8, 9 |
+| 7, 8, 9 | 1, 2, 3 |
+| * | ON/C |
+| # | = |
+| D | + |
+
+---
 
 ## Firmware Features
 
