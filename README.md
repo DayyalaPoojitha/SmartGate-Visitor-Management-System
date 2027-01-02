@@ -61,6 +61,7 @@ The ARM7 LPC2148 microcontroller acts as the central controller of the SmartGate
 
 The system uses Flash memory to store authorized Visitor IDs, while RAM maintains visitor entry/exit status, occupancy and visit duration.
 
+```mermaid
 flowchart TD
     subgraph INPUTS["Inputs and Clock"]
         A["4x4 Keypad"]
@@ -96,6 +97,7 @@ flowchart TD
     E <--> G
     G --> K
     G --> L
+```
 
 **System Working:**
 
